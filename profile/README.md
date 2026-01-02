@@ -6,3 +6,5 @@
 Pikule is an organisation repository for an entertainment search engine created by Velivian Fesothe.
 
 Pikule is owned by Furtainment.com, More info: <a href="https://pikule.com">pikule.com</a>
+
+Pikule Stands for "Pick your Universal Language Entertainer"
